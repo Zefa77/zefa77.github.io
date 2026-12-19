@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gretzky — Local-first developer tools</title>
+  <meta name="description" content="Local-first developer tools, terminal UIs, and privacy software in TypeScript and Node.js. Creator of Foxback, Lynxpace, and Ghostcheck." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a href="/" class="identity">
+        <span class="identity-name">Gretzky</span>
+        <span class="identity-handle">@Zefa77</span>
+      </a>
+      <nav class="topbar-links" aria-label="Links">
+        <a href="https://github.com/Zefa77" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h1>Local-first developer tools.</h1>
+        <p class="lead">
+          Building terminal UIs, AI coding-agent utilities, and privacy software in
+          <strong>TypeScript</strong> and <strong>Node.js</strong>. Everything runs locally on your machine — zero cloud accounts, zero telemetry, $0 to run.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="suite-heading">
+        <div class="section-head">
+          <h2 id="suite-heading">AI Coding Agent Suite</h2>
+          <p class="section-note">
+            Two companion tools that watch the same 5 local agent logs read-only (Claude Code, Codex CLI, Cursor, Gemini CLI, Antigravity) with zero hooks — <strong>Foxback</strong> catches meltdowns; <strong>Lynxpace</strong> predicts finish time.
+          </p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card">
+            <div class="project-top">
+              <div>
+                <div class="project-title-row">
+                  <h3><a href="https://zefa77.github.io/foxback/">Foxback</a></h3>
+                  <span class="role-badge role-badge--warm">Catches meltdowns</span>
+                </div>
+                <p class="project-desc">
+                  Background terminal smoke detector for retry loops, thinking spirals, context thrash, token spikes, and risky edits — with native OS pop-ups, a step-by-step trace inspector, and 1-key Rescue Prompts.
+                </p>
+              </div>
+            </div>
+            <div class="project-bottom">
+              <code class="cmd-chip">npx foxback</code>
+              <div class="project-links">
+                <a href="https://zefa77.github.io/foxback/">Site</a>
+                <a href="https://zefa77.github.io/foxback/quickstart.html">Quickstart</a>
+                <a href="https://github.com/Zefa77/foxback" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <div>
+                <div class="project-title-row">
+                  <h3><a href="https://zefa77.github.io/lynxpace/">Lynxpace</a></h3>
+                  <span class="role-badge role-badge--cool">Predicts finish time</span>
+                </div>
+                <p class="project-desc">
+                  Live terminal HUD and local web dashboard powered by <code>lynxhorizon-1</code> — predicts remaining tokens, tool steps, seconds, and cost with honest <code>[low–high]</code> uncertainty bands and scope-spike deltas.
+                </p>
+              </div>
+            </div>
+            <div class="project-bottom">
+              <code class="cmd-chip">npx lynxpace --demo</code>
+              <div class="project-links">
+                <a href="https://zefa77.github.io/lynxpace/">Site</a>
+                <a href="https://zefa77.github.io/lynxpace/quickstart.html">Quickstart</a>
+                <a href="https://github.com/Zefa77/lynxpace" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="privacy-heading">
+        <div class="section-head">
+          <h2 id="privacy-heading">Privacy &amp; OSINT</h2>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card">
+            <div class="project-top">
+              <div>
+                <div class="project-title-row">
+                  <h3><a href="https://zefa77.github.io/ghostcheck/">Ghostcheck</a></h3>
+                  <span class="role-badge">Footprint auditor</span>
+                </div>
+                <p class="project-desc">
+                  Local-first digital footprint auditor across 550+ sites, emails, GitHub, Gravatar, OpenPGP, local <code>.mbox</code> archives, and breach catalogs — running on <code>127.0.0.1</code> with no database and no tracking.
+                </p>
+              </div>
+            </div>
+            <div class="project-bottom">
+              <span class="meta-chip">Node.js · TypeScript · Three.js</span>
+              <div class="project-links">
+                <a href="https://zefa77.github.io/ghostcheck/">Live Preview</a>
+                <a href="https://github.com/Zefa77/ghostcheck" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>TypeScript · Node.js 22+ · Local-first · MIT</span>
+      <a href="https://github.com/Zefa77" target="_blank" rel="noopener">github.com/Zefa77</a>
+    </footer>
+  </div>
+</body>
+</html>
